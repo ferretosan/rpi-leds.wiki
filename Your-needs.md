@@ -38,4 +38,4 @@ Well, it's actually pretty simple. Just add 2 more lines of code, and done! Have
 
 There you go. How to use it. But, one last thing. Make sure to quickly paste this into your terminal:
 
-'sudo apt install python3-rpi.gpio'
+`sudo apt install python3-rpi.gpio`
