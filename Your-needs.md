@@ -28,13 +28,13 @@ Well, it's actually pretty simple. Just add 2 more lines of code, and done! Have
 
 'gpio.setmode(board)'
 
-'gpio.setup(12, gpio.OUT)
+'gpio.setup(12, gpio.OUT)'
 
-'gpio.setup(29, gpio.OUT)
+'gpio.setup(29, gpio.OUT)'
 
-'gpio.output(12, 1)
+'gpio.output(12, 1)'
 
-'gpio.output(29, 1)
+'gpio.output(29, 1)'
 
 There you go. How to use it. But, one last thing. Make sure to quickly paste this into your terminal:
 
